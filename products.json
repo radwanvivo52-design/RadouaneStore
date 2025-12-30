@@ -1,0 +1,357 @@
+[
+    {
+        "id": 0,
+        "name": "HP essential laptop, 14 HD display, intel celeron N4120, 16GB RAM, 64GB eMMC, webcam, HDMI, wi-Fi, RJ-45, 1 tear office 365, windows 11 home",
+        "category": "Laptops",
+        "img": "imgs/laptop 9.webp",
+        "otherImages": ["imgs/laptop 10.jpg","imgs/laptop 11.jpg","imgs/laptop 12.jpg"],
+        "price": 560
+    },
+    {
+        "id": 1,
+        "name": "Lenovo olympus microsoft 365 personal",
+        "category": "Laptops",
+        "img": "imgs/laptop 13.jpg",
+        "otherImages": ["imgs/laptop 14.jpg","imgs/laptop 15.webp","imgs/laptop 14.jpg"],
+        "price": 368,
+        "promotion": 30
+    },
+    {
+        "id": 2,
+        "name": "HP flashing 14 laptop with 1 year office 365 | 8GB RAM | 224GB storage (64GB eMMC + 160GB docking station set) | intel 4-core processor | webcame, windows 11",
+        "category": "Laptops",
+        "img": "imgs/laptop 17.jpg",
+        "otherImages": ["imgs/laptop 18.jpg","imgs/laptop 19.jpg","imgs/laptop 20.webp"],
+        "price": 560
+    },
+    {
+        "id": 3,
+        "name": "laptop Core i7 1TB SSD Storage , 16 GB Memory bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla",
+        "category": "Laptops",
+        "img": "imgs/laptop 1.webp",
+        "otherImages": ["imgs/laptop 2.webp","imgs/laptop 3.webp","imgs/laptop 4.webp"],
+        "price": 1699
+    },
+    {
+        "id": 4,
+        "name": "HP stream 14 HD brightView laptop, intel celeron N4120, 16GB RAM, 416GB storage (64GB eMMC + 160GB docking station set) | intel UHD graphics, 720p camear, wi-Fi, 1 year office 365, windows 11",
+        "category": "Laptops",
+        "img": "imgs/laptop 21.webp",
+        "otherImages": ["imgs/laptop 22.webp","imgs/laptop 23.jpg","imgs/laptop 24.jpg"],
+        "price": 1899
+    },
+    {
+        "id": 5,
+        "name": "HP pavilion 15.6 HD touchscreen anti-glare laptop, 16GB RAM, 1TB SSD storage, intel core processor up to 4.1GHz, Up to 11 hours long battery life, type-C, HDMI, windows 11 home",
+        "category": "Laptops",
+        "img": "imgs/laptop 25.webp",
+        "otherImages": ["imgs/laptop 26.jpg","imgs/laptop 27.jpg","imgs/laptop 28.jpg"],
+        "price": 1599
+    },
+    {
+        "id": 6,
+        "name": "laptop accer Core i5 1TB SSD Storage , 16 GB Memory , heigher performance",
+        "category": "Laptops",
+        "img": "imgs/laptop 5.webp",
+        "otherImages": ["imgs/laptop 5.webp","imgs/laptop 2.webp","imgs/laptop 1.webp"],
+        "price": 1999
+    },
+
+
+
+
+
+    {
+        "id": 0,
+        "name": "iphone 12 pro Max",
+        "category": "Mobiles",
+        "img": "imgs/i phone 1.jpg",
+        "otherImages": ["imgs/i phone 2.jpg","imgs/i phone 3.jpg","imgs/i phone 4.jpeg"],
+        "price": 100,
+        "promotion": 30
+    },
+    {
+        "id": 1,
+        "name": "redmi note 12 5G",
+        "category": "Mobiles",
+        "img": "imgs/redmi 1.jpg",
+        "otherImages": ["imgs/redmi 2.jpg","imgs/redmi 3.jpg","imgs/redmi 4.jpg"],
+        "price": 368,
+        "promotion": 18
+    },
+    {
+        "id": 2,
+        "name": "Apple iPhone 12, 64GB",
+        "category": "Mobiles",
+        "img": "imgs/phone 1.webp",
+        "otherImages": ["imgs/phone 2.jpg","imgs/phone 3.jpg","imgs/phone 4.jpg"],
+        "price": 368,
+        "promotion": 16
+    },
+    {
+        "id": 3,
+        "name": "Apple iPhone 13, 128GB",
+        "category": "Mobiles",
+        "img": "imgs/phone 5.jpg",
+        "otherImages": ["imgs/phone 6.jpg","imgs/phone 7.jpg","imgs/phone 8.jpg"],
+        "price": 368
+    },
+    {
+        "id": 4,
+        "name": "for iPhone 17 Pro Case Camera Control, Compatible width MagSafe, Shockproof Military-Grade Protection, Magnetic Phone Case for iPhone 17 Pro",
+        "category": "Mobiles",
+        "img": "imgs/phone 9.webp",
+        "otherImages": ["imgs/phone 10.jpg","imgs/phone 11.jpg","imgs/phone 12.jpg"],
+        "price": 368
+    },
+    {
+        "id": 5,
+        "name": "Phone OTTERBO",
+        "category": "Mobiles",
+        "img": "imgs/phone 13.webp",
+        "otherImages": ["imgs/phone 14.jpg","imgs/phone 15.jpg","imgs/phone 16.jpg"],
+        "price": 368
+    },
+    {
+        "id": 6,
+        "name": "SAMSUNG Galaxy S25 Ultra, 512GB Smatphone, Unlocked Android, AI Night Mode Camera , snapdragon 8 elite fast processor, 5000mAh battery, built-in S pen, 2025, uS 1 yr warranty",
+        "category": "Mobiles",
+        "img": "imgs/phone 17.webp",
+        "otherImages": ["imgs/phone 18.jpg","imgs/phone 19.jpg","imgs/phone 20.jpg"],
+        "price": 368
+    },
+    {
+        "id": 7,
+        "name": "motorola moto g stylus 5G | 2024 | unlocked | made for US 8/256GB | 50MP camera",
+        "category": "Mobiles",
+        "img": "imgs/phone 21.jpg",
+        "otherImages": ["imgs/phone 22.webp","imgs/phone 23.jpg","imgs/phone 24.jpg"],
+        "price": 368
+    },
+    {
+        "id": 8,
+        "name": "A07 unlocked cell phone, android 12 unlocked phone, 4500mAh 10W fast smartphones, 13MP+8MP, 6.52 inch HD+, 4GB + 64GB/SD 256GB mobile phone, fingerprint/Face ID, 4G dual SIM phone",
+        "category": "Mobiles",
+        "img": "imgs/phone 25.webp",
+        "otherImages": ["imgs/phone 26.jpg","imgs/phone 27.jpg","imgs/phone 28.jpg"],
+        "price": 368,
+        "promotion": 19
+    },
+
+
+
+
+
+    {
+        "id": 0,
+        "name": "clothes oversize",
+        "category": "Clothes",
+        "img": "imgs/clothes 1.jpg",
+        "otherImages": ["imgs/clothes 2.jpg","imgs/clothes 3.jpg","imgs/clothes 4.jpg"],
+        "price": 368,
+        "promotion": 30
+    },
+    {
+        "id": 1,
+        "name": "redmi note 12 5G",
+        "category": "Clothes",
+        "img": "imgs/clothes 6.jpg",
+        "otherImages": ["imgs/clothes 5.jpg","imgs/clothes 3.jpg","imgs/clothes 4.jpg"],
+        "price": 368
+    },
+    {
+        "id": 2,
+        "name": " Clothes Clothes Clothes Clothes",
+        "category": "Clothes",
+        "img": "imgs/clothes 7.jpg",
+        "otherImages": ["imgs/clothes 8.jpg","imgs/clothes 9.jpg","imgs/clothes 10.jpg"],
+        "price": 368,
+        "promotion": 30
+    },
+
+
+
+    {
+        "id": 0,
+        "name": "headphones",
+        "category": "Headphones",
+        "img": "imgs/kit 1.jpg",
+        "otherImages": ["imgs/kit 2.webp","imgs/kit 3.jpg","imgs/kit 3.jpg"],
+        "price": 368,
+        "promotion": 30
+    },
+    {
+        "id": 1,
+        "name": "soundcore anker life Q20 hybrid active noise cancelling headphones, wireless over ear bluetooth headphones, 60H playtime",
+        "category": "Headphones",
+        "img": "imgs/kit 5.webp",
+        "otherImages": ["imgs/kit 6.jpg","imgs/kit 7.jpg","imgs/kit 8.jpg"],
+        "price": 368
+    },
+    {
+        "id": 2,
+        "name": "BERIBES bluetooth Headphones over ear, 65H playtime and 6 EQ music modes wireless Headphones with microphone, HiFi stereo foldable lightweight headset",
+        "category": "Headphones",
+        "img": "imgs/kit 9.webp",
+        "otherImages": ["imgs/kit 10.jpg","imgs/kit 11.jpg","imgs/kit 12.jpg"],
+        "price": 368
+    },
+    {
+        "id": 3,
+        "name": "soundcore by anker Q20i hybrid active noise cancelling Headphones wireless over-Ear bluetooth, 40H long ANC playtime, Hi-Res audio, big bass",
+        "category": "Headphones",
+        "img": "imgs/kit 13.webp",
+        "otherImages": ["imgs/kit 14.jpg","imgs/kit 15.jpg","imgs/kit 16.jpg"],
+        "price": 368,
+        "promotion": 21
+    },
+    {
+        "id": 4,
+        "name": "picun b8 blutooth  Headphones, 120H playtime Headphones wireless bluetooth with 3EQ modes, low latency, hands-free calls, over ear Headphones for travel home office cellphone PC black",
+        "category": "Headphones",
+        "img": "imgs/kit 17.webp",
+        "otherImages": ["imgs/kit 18.jpg","imgs/kit 19.jpg","imgs/kit 20.jpg"],
+        "price": 368
+    },
+
+
+
+
+
+    {
+        "id": 0,
+        "name": "nice swatch quarts good quality made in Morrocco",
+        "category": "Accessories",
+        "img": "imgs/fashion 1.jpg",
+        "otherImages": ["imgs/fashion 2.jpg","imgs/fashion 3.jpg","imgs/fashion 4.jpg"],
+        "price": 368,
+        "promotion": 30
+    },
+    {
+        "id": 1,
+        "name": "a good quality of a swatch quarts good quality made in Turkey",
+        "category": "Accessories",
+        "img": "imgs/fashion 5.jpg",
+        "otherImages": ["imgs/fashion 6.jpg","imgs/fashion 3.jpg","imgs/fashion 4.jpg"],
+        "price": 368
+    },
+    {
+        "id": 2,
+        "name": "a good quality of a swatch quarts good quality made in Turkey",
+        "category": "Accessories",
+        "img": "imgs/watches 1.jpg",
+        "otherImages": ["imgs/watches 2.jpg","imgs/watches 3.jpg","imgs/watches 4.jpg"],
+        "price": 368
+    },
+    {
+        "id": 3,
+        "name": "SEIKO SSB347 watch for men-Essentials-quartz chronograph, tachymeter",
+        "category": "Accessories",
+        "img": "imgs/watches 5.jpg",
+        "otherImages": ["imgs/watches 6.jpg","imgs/watches 7.jpg","imgs/watches 8.jpg"],
+        "price": 368
+    },
+    {
+        "id": 4,
+        "name": "a good quality of a swatch quarts good quality made in Turkey",
+        "category": "Accessories",
+        "img": "imgs/watches 9.jpg",
+        "otherImages": ["imgs/watches 10.jpg","imgs/watches 11.jpg","imgs/watches 12.jpg"],
+        "price": 368
+    },
+    {
+        "id": 5,
+        "name": "a good quality of a swatch quarts good quality made in Turkey",
+        "category": "Accessories",
+        "img": "imgs/watches 13.jpg",
+        "otherImages": ["imgs/watches 14.jpg","imgs/watches 15.jpg","imgs/watches 16.jpg"],
+        "price": 368
+    },
+
+
+
+
+    {
+        "id": 0,
+        "name": "mixing bowls with lid set, 27PCS kitchen utensils metal bowl stainless steel nesting bowls, measuring cups and spoons egg whisk for baking",
+        "category": "Appliances",
+        "img": "imgs/applianc 1.webp",
+        "otherImages": ["imgs/applianc 2.jpg","imgs/applianc 3.jpg","imgs/applianc 4.jpg"],
+        "price": 368
+    },
+    {
+        "id": 1,
+        "name": "umite chef mixing bowls with airtight lids, 26Pcs stainless steel bowls set, 3 grater attachmengts & colorful non-Slip bottoms size 7, 4, 2.5, 2.0, 1.5, 1QT, great for mixing & serving",
+        "category": "Appliances",
+        "img": "imgs/applianc 5.jpg",
+        "otherImages": ["imgs/applianc 6.jpg","imgs/applianc 7.jpg","imgs/applianc 8.webp"],
+        "price": 368
+    },
+    {
+        "id": 2,
+        "name": "HONOGBAKE bakeware sets, baking pans set, nonstick oven pan for kitchen with wider grips, 10 pieces including rack, cookie sheet, cake pans, loaf pan, muffin pan, pizza pan",
+        "category": "Appliances",
+        "img": "imgs/applianc 9.webp",
+        "otherImages": ["imgs/applianc 10.jpg","imgs/applianc 11.jpg","imgs/applianc 12.jpg"],
+        "price": 368,
+        "promotion": 15
+    },
+    {
+        "id": 3,
+        "name": "cuisinart air freyer toaster oven with grill, 1800W 8-1 air freyer oven with bake, convection bake, grill, broil and warm options, large capacity, 60-Minute timer, TOA-70",
+        "category": "Appliances",
+        "img": "imgs/applianc 13.jpg",
+        "otherImages": ["imgs/applianc 14.jpg","imgs/applianc 15.jpg","imgs/applianc 16.webp"],
+        "price": 368
+    },
+
+
+
+
+
+
+    {
+        "id": 0,
+        "name": "new balence new balence nice shoes new balence",
+        "category": "Sneakers",
+        "img": "imgs/shoes 15.jpg",
+        "otherImages": ["imgs/shoes 13.jpg","imgs/shoes 5.jpg","imgs/shoes 1.jpg"],
+        "price": 560,
+        "promotion": 30
+    },
+    {
+        "id": 1,
+        "name": "new balence good shoes new balence",
+        "category": "Sneakers",
+        "img": "imgs/shoes 1.jpg",
+        "otherImages": ["imgs/shoes 5.jpg","imgs/shoes 13.jpg","imgs/shoes 14.jpg"],
+        "price": 560,
+        "promotion": 30
+    },
+    {
+        "id": 2,
+        "name": "shoes new balence new balence new balence",
+        "category": "Sneakers",
+        "img": "imgs/shoes 14.jpg",
+        "otherImages": ["imgs/shoes 5.jpg","imgs/shoes 15.jpg","imgs/shoes 14.jpg"],
+        "price": 560
+    },
+    {
+        "id": 3,
+        "name": "simple shoes simple shoes simple shoes simple shoes",
+        "category": "Sneakers",
+        "img": "imgs/shoes 2.jpg",
+        "otherImages": ["imgs/shoes 8.jpg","imgs/shoes 9.jpg","imgs/shoes 10.jpg"],
+        "price": 560
+    },
+    {
+        "id": 4,
+        "name": "good shoes reedbook reedbook reedbook reedbook",
+        "category": "Sneakers",
+        "img": "imgs/shoes 3.jpg",
+        "otherImages": ["imgs/shoes 4.jpg","imgs/shoes 6.jpg","imgs/shoes 7.jpg"],
+        "price": 560,
+        "promotion": 30
+    }
+
+]

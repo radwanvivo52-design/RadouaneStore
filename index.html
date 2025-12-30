@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><!-- to support all characters and all languages  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- for responsive design on mobile  -->
+    <meta name="description" content="this is my own store, here! you will find all products to you need">
+    <title>My Store </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"><img src="imgs/IMG_20250918_175931.jpg" alt=""></div>
+            <div class="categories cp" id="categories">
+                <span><i class="fa-solid fa-bars"></i></span>
+                <span>Go to a Category</span>
+                <span></span>
+                <ul id="list"></ul>
+            </div>
+            <div class="cart-icon cp appear-cart">
+                <span class="items-in-cart">0</span>
+                <span><i class="fa-solid fa-cart-shopping"></i></span>
+            </div>
+            <div id="btn-bars"><i class="fa-solid fa-bars"></i></div>
+            <div id="more-options">
+                <div id="div-remove">More Options : <span id="btn-remove-opts" class="cp"><i class="fa-solid fa-circle-xmark"></i></span></div>
+                <div class="appear-cart"><span>Cart</span><span class="items-in-cart">0</span></div>
+                <ul id="list-small-screens"></ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container-of-cart">
+        <div class="cart">
+            <div>
+                <div>You have <span class="items-in-cart">0</span> products in Your Cart</div>
+                <span class="disappear-cart cp"><i class="fa-solid fa-circle-xmark"></i></span>
+            </div>
+            <div id="products"></div>
+            <div>Total: <span>$<span id="total">0</span></span></div>
+            <div type="button" class="cp" id="btn-shope"><a href="#">Shope Now</a></div><!-- href="form.html" target="_blank"-->
+        </div>
+    </div>
+
+    <div class="details-of-product"></div>
+
+    <div class="all-products">
+        <div class="container">
+            <div class="title-of-category"><div></div><h3 id="Mobiles">Mobiles</h3><div></div></div>
+            <div class="container-of-products"></div>
+            <div class="title-of-category"><div></div><h3 id="Appliances">Appliances</h3><div></div></div>
+            <div class="container-of-products"></div>
+            <div class="title-of-category"><div></div><h3 id="Laptops">Laptops</h3><div></div></div>
+            <div class="container-of-products"></div>
+            <div class="title-of-category"><div></div><h3 id="Sneakers">Sneakers</h3><div></div></div>
+            <div class="container-of-products"></div>
+            <div class="title-of-category"><div></div><h3 id="Clothes">Clothes</h3><div></div></div>
+            <div class="container-of-products"></div>
+            <div class="title-of-category"><div></div><h3 id="Accessories">Accessories</h3><div></div></div>
+            <div class="container-of-products"></div>
+            <div class="title-of-category"><div></div><h3 id="Headphones">Headphones</h3><div></div></div>
+            <div class="container-of-products"></div>
+        </div>
+    </div>
+
+    <div class="finally">
+        <div>Your purchase was successful. You will receive your items within 48 hours</div>
+        <img src="../imgs/checked.png" class="img-succussful" alt="">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo-image">
+                <img src="imgs/IMG_20250918_175931.jpg" alt="">
+            </div>
+            <div class="icons-footer">
+                <a href="#" target="_blank"><i class="fa-brands fa-facebook">.</i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-instagram">.</i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-twitter">.</i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-youtube">.</i></a>
+            </div>
+        </div>
+    </footer>
+    <div class="container after-footer">&copy;All Rights Is Reserved <hr> Made by RADOUANE</div>
+
+    <!-- Alert to user -->
+    <div class="container-alert">
+        <div class="message"></div>
+        <div id="btn-ok">Ok</div>
+    </div>
+    <div class="decrease-opacity"></div>
+    <script src="main.js"></script>
+</body>
+</html>
